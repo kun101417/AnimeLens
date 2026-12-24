@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Runtime data, models, and build/deploy bundles (excluded from Git)
+data/
+!data/.gitkeep
+dist/
+*.zip
+*.tar.gz
+*.bak
+
+# Local backups and internal workspace handoff notes
+frontend_backup_*/
+ANTIGRAVITY_HANDOFF.md
+ANTIGRAVITY_START.txt
+docs/公网发布记录-*.md
